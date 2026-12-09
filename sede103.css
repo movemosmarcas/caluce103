@@ -459,3 +459,18 @@ h1, h2, h3 { font-family: var(--font-heading); line-height: 1.2; color: var(--gr
     .hero-slider .hero-title { font-size: 6.6vw; }
     .hero-slider .hero-title .hl { white-space: nowrap; }
 }
+
+/* Vida en la 103 */
+.life { padding: 24px 0 72px; }
+.life-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.life-grid img { width: 100%; height: 340px; object-fit: cover; object-position: center 30%; border-radius: 12px; }
+.life-grid .life-wide { grid-column: span 2; object-position: center; }
+@media (max-width: 980px) {
+    .life-grid { grid-template-columns: repeat(2, 1fr); }
+    .life-grid img { height: 260px; }
+}
+@media (max-width: 760px) {
+    .life { padding: 8px 0 56px; }
+    .life-grid { gap: 10px; }
+    .life-grid img { height: 220px; }
+}
