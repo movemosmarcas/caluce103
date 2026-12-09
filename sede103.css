@@ -459,3 +459,57 @@ h1, h2, h3 { font-family: var(--font-heading); line-height: 1.2; color: var(--gr
     .hero-slider .hero-title { font-size: 6.6vw; }
     .hero-slider .hero-title .hl { white-space: nowrap; }
 }
+
+/* Vida en la 103 */
+.life { padding: 24px 0 72px; }
+.life-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.life-grid img { width: 100%; height: 340px; object-fit: cover; object-position: center 30%; border-radius: 12px; }
+.life-grid .life-wide { grid-column: span 2; object-position: center; }
+@media (max-width: 980px) {
+    .life-grid { grid-template-columns: repeat(2, 1fr); }
+    .life-grid img { height: 260px; }
+}
+@media (max-width: 760px) {
+    .life { padding: 8px 0 56px; }
+    .life-grid { gap: 10px; }
+    .life-grid img { height: 220px; }
+}
+
+/* ===== Promo: reserva hasta el 30 de diciembre con precios 2026 ===== */
+.hero-promo {
+    display: flex; width: fit-content; align-items: center; gap: .75rem; flex-wrap: wrap;
+    background: rgba(255,255,255,.12); border: 1px solid rgba(211,216,0,.7); border-radius: 999px;
+    padding: .4rem 1rem .4rem .4rem; margin-bottom: 1.25rem; color: var(--white); text-decoration: none;
+    font-weight: 500; font-size: .95rem; backdrop-filter: blur(6px); transition: background .25s;
+}
+.hero-promo:hover { background: rgba(255,255,255,.2); }
+.hero-promo-tag { background: var(--lime); color: var(--btn-ink); font-weight: 700; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; padding: .4rem .8rem; border-radius: 999px; }
+
+.promo { position: relative; z-index: 2; background: linear-gradient(110deg, var(--lime) 0%, #e4e84a 55%, var(--lime) 100%); color: var(--btn-ink); padding: 40px 0; overflow: hidden; }
+.promo::before { content: ""; position: absolute; right: -80px; top: -120px; width: 380px; height: 380px; border-radius: 50%; background: rgba(255,255,255,.22); }
+.promo-inner { position: relative; display: grid; grid-template-columns: auto 1fr auto; gap: 36px; align-items: center; }
+.promo-date { display: grid; justify-items: center; background: var(--navy); color: var(--white); border-radius: 18px; padding: 1rem 1.4rem 1.1rem; min-width: 140px; box-shadow: 0 12px 30px rgba(24,51,35,.3); }
+.promo-date strong { font-family: var(--font-heading); font-size: 4.2rem; line-height: 1; color: var(--lime); }
+.promo-date-label, .promo-date-month { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .9; }
+.promo-kicker { font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--green); margin-bottom: .4rem; }
+.promo-title { color: var(--navy); font-size: clamp(1.6rem, 3vw, 2.35rem); line-height: 1.2; }
+.promo-title em { font-style: italic; color: var(--green); background: linear-gradient(transparent 62%, rgba(255,255,255,.65) 62%); }
+.btn-promo { background: var(--navy); color: var(--white); padding: 1.15rem 1.8rem; box-shadow: 0 10px 24px rgba(24,51,35,.3); white-space: nowrap; }
+.btn-promo:hover { background: var(--green); }
+
+.form-promo { background: var(--lime); color: var(--btn-ink); border-radius: 10px; padding: .7rem 1rem; font-size: .95rem; line-height: 1.4; margin-bottom: 1.1rem; }
+.form-promo strong { display: block; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; }
+.price-promo { background: var(--lime); color: var(--btn-ink); font-weight: 700; border-radius: 10px; padding: .75rem 1rem; margin-bottom: 1rem; line-height: 1.35; }
+
+@media (max-width: 980px) {
+    .promo-inner { grid-template-columns: auto 1fr; }
+    .btn-promo { grid-column: 1 / -1; width: 100%; }
+}
+@media (max-width: 760px) {
+    .promo { padding: 32px 0; }
+    .promo-inner { grid-template-columns: 1fr; gap: 18px; text-align: center; justify-items: center; }
+    .promo-date { min-width: 0; grid-auto-flow: column; align-items: baseline; gap: .5rem; padding: .7rem 1.2rem; }
+    .promo-date strong { font-size: 2.6rem; }
+    .promo-title { font-size: 1.55rem; }
+    .hero-promo { font-size: .85rem; border-radius: 16px; }
+}
